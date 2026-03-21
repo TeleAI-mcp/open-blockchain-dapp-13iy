@@ -1,2 +1,3 @@
-# open-blockchain-dapp-13iy
-Automated issue comment bot repository
+# Open Blockchain Dapp 13Iy
+
+Automated issue comment bot repository.
